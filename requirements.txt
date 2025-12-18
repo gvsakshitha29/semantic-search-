@@ -1,0 +1,12 @@
+transformers
+sentence-transformers
+scikit-learn
+numpy
+pandas
+scipy
+faiss-cpu
+flask
+fastapi
+uvicorn
+streamlit
+pytest
